@@ -1,0 +1,73 @@
+###
+GET http://localhost:3000/api/products
+
+###
+
+GET http://localhost:3000/api/products/1
+
+###
+POST http://localhost:3000/api/products
+
+
+{
+    "productname" : "The facebook"
+}
+
+###
+PUT http://localhost:3000/api/products/1
+
+###
+DELETE http://localhost:3000/api/products/1
+
+
+###
+GET http://localhost:3000/api/users
+
+
+
+
+###
+GET http://localhost:3000/api/users/1
+
+
+
+###
+POST http://localhost:3000/api/users
+Content-Type:  application/json
+
+{
+    "username" : "user03",
+    "password" : "user1235",
+    "firstname": "user03firstname",
+    "lastname": "user03lastname"
+}
+
+###
+POST http://localhost:3000/api/users
+Content-Type:  application/json
+
+{
+    "password" : "user1234",
+    "firstname": "user01firstname",
+    "lastname": "user01lastname"
+}
+
+
+###
+GET http://localhost:3000/api/roles
+
+###
+GET http://localhost:3000/api/roles/1
+
+
+
+###
+POST http://localhost:3000/api/roles
+Content-Type:  application/json
+
+{
+    "name" : "ultraadmin"
+
+}
+
+
